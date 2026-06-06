@@ -30,8 +30,12 @@ bootstrap_go_package {
     ],
     deps: [
         "go-cmp",
+        "spdx-tools-spdxcommon",
         "spdx-tools-spdxv2_2",
         "spdx-tools-spdxv2_3",
+    ],
+    testData: [
+        "../examples/**/*",
     ],
     testSrcs: [
         "json_v2_2_test.go",
